@@ -1,0 +1,39 @@
+[2026-05-27T05:46:33.452Z] INFO: Starting data sync...
+[2026-05-27T05:46:33.967Z] INFO: Syncing mantras for category: Bhagavad Gita
+[2026-05-27T05:46:34.469Z] INFO: Mock downloading audio from https://www.soundjay.com/misc/sounds/bell-ringing-01.mp3 to data/audio/bhagavad-gita_1_1.mp3
+[2026-05-27T05:46:34.470Z] INFO: Mock downloading audio from https://www.soundjay.com/misc/sounds/bell-ringing-01.mp3 to data/audio/bhagavad-gita_4_7.mp3
+[2026-05-27T05:46:34.470Z] INFO: Syncing mantras for category: Hanuman Chalisa
+[2026-05-27T05:46:34.972Z] INFO: Mock downloading audio from https://www.soundjay.com/misc/sounds/bell-ringing-01.mp3 to data/audio/hanuman-chalisa_1_1.mp3
+[2026-05-27T05:46:34.973Z] INFO: Syncing mantras for category: Durga Saptashati
+[2026-05-27T05:46:35.474Z] INFO: Data sync completed successfully.
+[2026-05-27T05:53:21.225Z] INFO: Starting data sync...
+[2026-05-27T05:53:21.745Z] INFO: Syncing mantras for category: Bhagavad Gita
+[2026-05-27T05:53:22.247Z] INFO: Mock downloading audio from https://www.soundjay.com/misc/sounds/bell-ringing-01.mp3 to data/audio/bhagavad-gita_1_1.mp3
+[2026-05-27T05:53:22.247Z] INFO: Mock downloading audio from https://www.soundjay.com/misc/sounds/bell-ringing-01.mp3 to data/audio/bhagavad-gita_4_7.mp3
+[2026-05-27T05:53:22.248Z] INFO: Syncing mantras for category: Hanuman Chalisa
+[2026-05-27T05:53:22.748Z] INFO: Mock downloading audio from https://www.soundjay.com/misc/sounds/bell-ringing-01.mp3 to data/audio/hanuman-chalisa_1_1.mp3
+[2026-05-27T05:53:22.749Z] INFO: Syncing mantras for category: Durga Saptashati
+[2026-05-27T05:53:23.250Z] INFO: Data sync completed successfully.
+[2026-05-27T06:05:05.637Z] INFO: Server listening on http://localhost:3000
+[2026-05-27T06:13:03.251Z] INFO: Starting data sync...
+[2026-05-27T06:13:03.257Z] INFO: Fetching chapters from Bhagavad Gita API...
+[2026-05-27T06:13:04.091Z] WARN: Failed to fetch real categories, falling back to mock data | {"error":"API returned 401: Unauthorized"}
+[2026-05-27T06:13:04.097Z] INFO: Syncing mantras for category: Bhagavad Gita
+[2026-05-27T06:13:04.098Z] INFO: Fetching verses for chapter 1 from Bhagavad Gita API...
+[2026-05-27T06:13:05.201Z] WARN: Failed to fetch real mantras for chapter 1, falling back to mock data | {"error":"API returned 401"}
+[2026-05-27T06:13:05.203Z] INFO: Syncing mantras for category: Hanuman Chalisa
+[2026-05-27T06:13:05.203Z] INFO: Fetching verses for chapter 2 from Bhagavad Gita API...
+[2026-05-27T06:13:05.290Z] WARN: Failed to fetch real mantras for chapter 2, falling back to mock data | {"error":"API returned 401"}
+[2026-05-27T06:33:51.169Z] INFO: Starting data sync...
+[2026-05-27T06:33:51.175Z] INFO: Fetching chapters from Bhagavad Gita API...
+[2026-05-27T06:33:51.676Z] WARN: Failed to fetch real categories, falling back to mock data | {"error":"API returned 401: Unauthorized"}
+[2026-05-27T06:33:51.676Z] INFO: Syncing mantras for category: Bhagavad Gita
+[2026-05-27T06:33:51.676Z] INFO: Fetching verses for chapter 1 from Bhagavad Gita API...
+[2026-05-27T06:33:51.923Z] WARN: Failed to fetch real mantras for chapter 1, falling back to mock data | {"error":"API returned 401"}
+[2026-05-27T06:33:51.927Z] INFO: Syncing mantras for category: Hanuman Chalisa
+[2026-05-27T06:33:51.927Z] INFO: Fetching verses for chapter 2 from Bhagavad Gita API...
+[2026-05-27T06:33:52.049Z] WARN: Failed to fetch real mantras for chapter 2, falling back to mock data | {"error":"API returned 401"}
+[2026-05-27T06:33:52.362Z] INFO: Server listening on http://localhost:3000
+[2026-05-27T07:29:24.731Z] INFO: Server listening on http://localhost:3000
+[2026-05-27T07:31:58.580Z] INFO: Received SIGTERM, shutting down...
+[2026-05-27T07:32:00.738Z] INFO: Server listening on http://localhost:3000

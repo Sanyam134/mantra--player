@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mantra-config
+data:
+  PORT: "3000"
+  GEETA_API_BASE_URL: "https://api.bhagavadgita.io/v2"
+  DATA_DIR: "/app/data"
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: data-storage
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi

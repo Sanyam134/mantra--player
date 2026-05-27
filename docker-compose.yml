@@ -1,0 +1,32 @@
+services:
+  # Backend API
+  mantra-backend:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    container_name: mantra-backend
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    networks:
+      - mantra-network
+
+  # Frontend Nginx Proxy
+  mantra-frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: mantra-frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - mantra-backend
+    networks:
+      - mantra-network
+    restart: unless-stopped
+
+networks:
+  mantra-network:
+    driver: bridge

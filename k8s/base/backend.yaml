@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mantra-backend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mantra-backend
+  template:
+    metadata:
+      labels:
+        app: mantra-backend
+    spec:
+      containers:
+      - name: backend
+        image: mantra-backend:latest
+        ports:
+        - containerPort: 3000
+        envFrom:
+        - configMapRef:
+            name: mantra-config
+        volumeMounts:
+        - name: data-storage
+          mountPath: /app/data
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mantra-backend
+spec:
+  selector:
+    app: mantra-backend
+  ports:
+  - port: 3000
+    targetPort: 3000

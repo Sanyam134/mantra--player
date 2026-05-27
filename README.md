@@ -17,16 +17,24 @@ A local-first, ultra-lightweight mantra player web app.
 - **Responsive:** Mobile-first devotional aesthetic (Saffron theme).
 - **Scalable:** Built-in cluster mode via PM2; architecture ready for 10k+ users.
 
-## Deployment (Docker)
+## Deployment (Docker - Multi-Container)
 
-The easiest way to share and run this app is via Docker:
+The app uses a scalable architecture with separate Backend and Frontend containers.
 
 ```bash
-# 1. Build and start the container
+# 1. Build and start the containers
 docker-compose up -d --build
 
 # 2. Access the app
-# http://localhost:3000
+# http://localhost:8080
+```
+
+## Kubernetes Deployment
+I have included a full Kustomize setup for multiple environments.
+
+```bash
+# Deploy to Dev
+kubectl kustomize k8s/overlays/dev | kubectl apply -f -
 ```
 
 ## Manual Setup
@@ -59,3 +67,4 @@ npm start
 - [x] In-memory LRU caching.
 - [x] Static files served with long-term caching.
 - [x] No external CDNs or runtime dependencies.
+# mantra--player

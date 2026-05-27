@@ -1,0 +1,27 @@
+resources:
+- ../../base
+
+namePrefix: prod-
+
+patches:
+- target:
+    kind: Deployment
+    name: mantra-backend
+  patch: |-
+    - op: replace
+      path: /spec/replicas
+      value: 3
+- target:
+    kind: ConfigMap
+    name: mantra-config
+  patch: |-
+    - op: replace
+      path: /data/NODE_ENV
+      value: production
+- target:
+    kind: PersistentVolumeClaim
+    name: data-storage
+  patch: |-
+    - op: replace
+      path: /spec/resources/requests/storage
+      value: 10Gi

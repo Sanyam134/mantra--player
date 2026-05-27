@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mantra-frontend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mantra-frontend
+  template:
+    metadata:
+      labels:
+        app: mantra-frontend
+    spec:
+      containers:
+      - name: frontend
+        image: mantra-frontend:latest
+        ports:
+        - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mantra-frontend
+spec:
+  selector:
+    app: mantra-frontend
+  ports:
+  - port: 80
+    targetPort: 80
